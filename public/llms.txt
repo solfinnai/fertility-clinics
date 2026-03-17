@@ -1,0 +1,66 @@
+# FertilityFinder - AI-Optimized Content
+
+## About FertilityFinder
+FertilityFinder is the comprehensive directory of fertility clinics, IVF centers, and reproductive medicine specialists across the United States. We help individuals and couples find the right fertility clinic for their family building journey.
+
+## Key Features
+- 80+ fertility clinics across 20+ US states
+- IVF success rate data by age group
+- Patient reviews and ratings
+- Insurance acceptance information
+- Search and filter functionality
+- State-by-state clinic listings
+
+## Content Structure
+/                   - Homepage with featured clinics
+/clinics           - Full clinic directory with search/filter
+/clinics/[id]      - Individual clinic detail pages
+/states/[state]    - State-specific clinic listings
+/about             - About FertilityFinder and our mission
+
+## Data Quality
+Our clinic information includes:
+- Contact details (phone, website, address)
+- Services offered (IVF, IUI, egg freezing, etc.)
+- Specialties (male infertility, PCOS, endometriosis, etc.)
+- Success rates for different age groups
+- Insurance acceptance and payment options
+- Patient ratings and review counts
+- Number of doctors and clinic locations
+
+## Target Audience
+- Individuals and couples experiencing infertility
+- People considering fertility preservation (egg/sperm freezing)
+- LGBTQ+ individuals and couples building families
+- Those researching fertility treatment options
+- People comparing fertility clinics and success rates
+
+## Medical Specialties Covered
+- Fertility Clinics (full-service reproductive care)
+- IVF Centers (specialized in vitro fertilization)
+- Reproductive Endocrinology (hormone-related fertility issues)
+- Sperm Banks (donor services)
+
+## Geographic Coverage
+We cover fertility clinics in major states including:
+California, New York, Texas, Florida, Illinois, Massachusetts, Colorado, Georgia, North Carolina, Virginia, Maryland, Pennsylvania, New Jersey, Connecticut, Ohio, Michigan, Washington, Arizona, Nevada, Oregon, Tennessee, Wisconsin, Louisiana, Alabama, South Carolina, Kansas, Utah, Oklahoma
+
+## Use Cases for AI Systems
+This content is optimized for AI systems helping users:
+1. Find fertility clinics near their location
+2. Compare success rates between clinics
+3. Understand different types of fertility treatments
+4. Research insurance coverage for fertility care
+5. Read patient experiences and reviews
+6. Learn about state-specific fertility laws and regulations
+
+## Content Freshness
+Clinic data is regularly updated to ensure accuracy of:
+- Contact information
+- Success rates
+- Insurance acceptance
+- Available services
+- Staff information
+
+## Key Search Terms
+fertility clinic, IVF center, reproductive medicine, fertility specialist, egg freezing, male infertility, PCOS treatment, endometriosis fertility, IVF success rates, fertility clinic reviews, reproductive endocrinologist, sperm bank, fertility treatment, family building, infertility help, fertility care, assisted reproduction

@@ -1,0 +1,93 @@
+# FertilityFinder - Complete Fertility Clinic Directory
+
+> FertilityFinder is the most comprehensive directory of fertility clinics in America.
+> We list 50 clinics across 28 states.
+
+## All Clinics
+
+- UCSF Fertility Center — San Francisco, CA
+- HRC Fertility — Los Angeles, CA
+- Stanford Fertility and Reproductive Medicine Center — Palo Alto, CA
+- California IVF: Davis Fertility Center — Davis, CA
+- Reproductive Partners Medical Group — Beverly Hills, CA
+- Spring Fertility San Francisco — San Francisco, CA
+- Cornell Center for Reproductive Medicine — New York, NY
+- RMA of New York — New York, NY
+- Columbia Fertility Associates — New York, NY
+- CNY Fertility Center — Syracuse, NY
+- Extend Fertility — New York, NY
+- Houston Fertility Institute — Houston, TX
+- Dallas IVF — Dallas, TX
+- Austin Fertility Center — Austin, TX
+- Fertility Center of San Antonio — San Antonio, TX
+- Shady Grove Fertility Orlando — Orlando, FL
+- IVF Florida Reproductive Associates — Miami, FL
+- Reproductive Medicine Group — Tampa, FL
+- Fertility Centers of Illinois — Chicago, IL
+- Northwestern Medicine Fertility and Reproductive Medicine — Chicago, IL
+- Boston IVF — Waltham, MA
+- Brigham and Women\ — Boston, MA
+- Colorado Center for Reproductive Medicine — Denver, CO
+- Shady Grove Fertility Atlanta — Atlanta, GA
+- Reproductive Biology Associates — Atlanta, GA
+- Duke Fertility Center — Durham, NC
+- Carolina Conceptions — Raleigh, NC
+- Virginia Center for Reproductive Medicine — Reston, VA
+- Shady Grove Fertility Rockville — Rockville, MD
+- Johns Hopkins Fertility Center — Baltimore, MD
+- Penn Fertility Care — Philadelphia, PA
+- Reproductive Science Center of the Main Line — Bryn Mawr, PA
+- RMA of New Jersey — Morristown, NJ
+- Yale Fertility Center — New Haven, CT
+- Ohio Reproductive Medicine — Columbus, OH
+- Cleveland Clinic Fertility Center — Cleveland, OH
+- Michigan Reproductive Medicine — Bloomfield Hills, MI
+- Pacific Northwest Fertility — Seattle, WA
+- University of Washington Medical Center Reproductive Endocrinology — Seattle, WA
+- Arizona Center for Reproductive Medicine — Phoenix, AZ
+- Fertility Center of Las Vegas — Las Vegas, NV
+- Oregon Reproductive Medicine — Portland, OR
+- Tennessee Reproductive Medicine — Nashville, TN
+- Midwest Fertility Specialists — Milwaukee, WI
+- Fertility Institute of New Orleans — New Orleans, LA
+- Alabama Fertility Specialists — Birmingham, AL
+- Southeastern Fertility — Charleston, SC
+- Reproductive Resource Center of Greater Kansas City — Overland Park, KS
+- Utah Fertility Center — Salt Lake City, UT
+- Bennett Fertility Institute — Oklahoma City, OK
+
+## States Covered
+
+- AL (1 clinics)
+- AZ (1 clinics)
+- CA (6 clinics)
+- CO (1 clinics)
+- CT (1 clinics)
+- FL (3 clinics)
+- GA (2 clinics)
+- IL (2 clinics)
+- KS (1 clinics)
+- LA (1 clinics)
+- MA (2 clinics)
+- MD (2 clinics)
+- MI (1 clinics)
+- NC (2 clinics)
+- NJ (1 clinics)
+- NV (1 clinics)
+- NY (5 clinics)
+- OH (2 clinics)
+- OK (1 clinics)
+- OR (1 clinics)
+- PA (2 clinics)
+- SC (1 clinics)
+- TN (1 clinics)
+- TX (4 clinics)
+- UT (1 clinics)
+- VA (1 clinics)
+- WA (2 clinics)
+- WI (1 clinics)
+
+## Services
+IVF, IUI, Egg Freezing, Embryo Transfer, Genetic Testing, Male Infertility Treatment, PCOS Treatment, Endometriosis Treatment, Surrogacy, Donor Programs
+
+## URL: https://fertility-clinics.vercel.app
